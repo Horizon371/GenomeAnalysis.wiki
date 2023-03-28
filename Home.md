@@ -29,12 +29,12 @@ conditions.
 
 Extra analyses:
 
-● Genome assembly with Illumina and Nanopore reads.
-● Assembly evaluation (extra methods).
-● Plasmid identification.
-● SNPs calling.
-● Evaluate antibiotic resistance potential.
-● Identify essential genes for growth in human serum based on the Tn-Seq data
+* Genome assembly with Illumina and Nanopore reads.
+* Assembly evaluation (extra methods).
+* Plasmid identification.
+* SNPs calling.
+* Evaluate antibiotic resistance potential.
+* Identify essential genes for growth in human serum based on the Tn-Seq data
 analysis.
 
 ## Time plan
