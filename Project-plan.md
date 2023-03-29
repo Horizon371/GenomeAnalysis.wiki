@@ -2,8 +2,6 @@
 
 ## Overview
 
-### Goals
-
 Enterococcus faecium is a gram positive bacterium that is a frequent cause of bloodstream infections in hospitalized patients. Its acquired resistance to multiple antibiotics has led to a public health concern.
 
 The project entails the analysis of transcriptomics data to determine the expression patterns of E.faecium in different mediums. In order to apply the transcriptomics data, the complete genomic sequence of the E745 E. faecium strain has been determined through a combination of short-read Illumina sequencing and long-read Pacific Biosciences and Oxford Nanopore sequencing.
