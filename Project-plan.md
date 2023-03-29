@@ -46,3 +46,30 @@ analysis.
 | Differential Expression | Htseq | - | - | 2 - 7 h |
 
 ## Data management
+
+```
+
+.
+└── genome analysis/
+    ├── analysis/
+    │   └── preprocessing/
+    │       └── trimming
+    ├── code/
+    │   ├── script1.sh
+    │   └── script2.sh
+    └── data/
+        ├── metadata
+        ├── raw_data/
+        │   ├── genomics_data/
+        │   │   ├── Illumina
+        │   │   ├── Pacbio
+        │   │   └── Nanopore
+        │   └── transcriptomics_data/
+        │       ├── RNA-Seq_BH
+        │       ├── RNA-Seq_Serum
+        │       ├── Tn-Seq_BHI
+        │       ├── Tn-Seq_HSerum
+        │       └── Tn-Seq_Serum
+        └── trimmed_data
+
+```
