@@ -1,1 +1,1 @@
-Main page
+* [Project plan](https://github.com/Horizon371/GenomeAnalysis/wiki/Project-plan)
