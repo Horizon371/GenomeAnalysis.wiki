@@ -34,8 +34,8 @@ analysis.
 
 ## Time plan
 
-| Analysis Step | Software | Input | Output |  Time  |
-|  ------- |  -------- | ------- | -------- | ------- |
+| Analysis Step | Software | Input | Output |  Time  | Status |
+|  ------- |  -------- | ------- | -------- | ------- | ----- |
 | Read Quality Control | Fast QC | FASTQ files | data quality report | 10 min |
 | Reads preprocessing | Trimmomatic | FASTQ files | - | 50 min |
 | DNA assembly | Spades / Canu | - | - | 2 h / 4,5 h |
