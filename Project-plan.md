@@ -43,6 +43,6 @@ analysis.
 | Assembly evaluation | MUMmerplot | - | - | 5 min |
 | Annotation | Prokka | - | - | 5 min |
 | Aligner | BWA | - | - | 30 min |
-| Differential Expression | Htseq | - | - | 2 -7 h |
+| Differential Expression | Htseq | - | - | 2 - 7 h |
 
 ## Data management
