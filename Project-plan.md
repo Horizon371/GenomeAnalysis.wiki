@@ -37,8 +37,8 @@ analysis.
 
 | Analysis Step | Software | Input | Output |  Time  |
 |  ------- |  -------- | ------- | -------- | ------- |
-| Read Quality Control | Fast QC | - | - | 10 min |
-| Reads preprocessing | Trimmomatic | - | - | 50 min |
+| Read Quality Control | Fast QC | FASTQ files | data quality report | 10 min |
+| Reads preprocessing | Trimmomatic | FASTQ files | - | 50 min |
 | DNA assembly | Spades / Canu | - | - | 2 h / 4,5 h |
 | Assembly evaluation | MUMmerplot | - | - | 5 min |
 | Annotation | Prokka | - | - | 5 min |
