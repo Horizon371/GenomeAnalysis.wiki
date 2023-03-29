@@ -48,12 +48,17 @@ analysis.
 ## Data management
 
 ```
-
 .
 └── genome analysis/
     ├── analysis/
     │   └── preprocessing/
-    │       └── trimming
+    │       ├── trimmed/
+    │       │   ├── trimmed_file1.fastq
+    │       │   └── trimmed_file2.fastq
+    │       ├── fastq_raw/
+    │       │   └── report.txt
+    │       └── fastq_trim/
+    │           └── report.txt
     ├── code/
     │   ├── script1.sh
     │   └── script2.sh
