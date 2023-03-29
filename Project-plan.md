@@ -8,11 +8,7 @@ Enterococcus faecium is a gram positive bacterium that is a frequent cause of bl
 
 Our goal is to identify which genes allow the proliferation of E. faecium in human blood.
 
-### Type of sample
-
-
-
-### Type of data
+In our 
 
 ## Software and Analyses
 
@@ -38,5 +34,15 @@ Extra analyses:
 analysis.
 
 ## Time plan
+
+| Analysis Step | Software | Input | Output |  Time  |
+|  ------- |  -------- | ------- | -------- | ------- |
+| Read Quality Control | Fast QC | - | - | 10 min |
+| Reads preprocessing | Trimmomatic | - | - | 50 min |
+| DNA assembly | Spades / Canu | - | - | 2 h / 4,5 h |
+| Assembly evaluation | MUMmerplot | - | - | 5 min |
+| Annotation | Prokka | - | - | 5 min |
+| Aligner | BWA | - | - | 30 min |
+| Differential Expression | Htseq | - | - | 2 -7 h |
 
 ## Data management
