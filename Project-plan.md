@@ -37,7 +37,7 @@ analysis.
 | Analysis Step | Software | Input | Output |  Time  | Status | Deadline |
 |  ------- |  -------- | ------- | -------- | ------- | ----- | --------- |
 | Read Quality Control | Fast QC | FASTQ files | data quality report | 10 min | Done | 03.04
-| Reads preprocessing | Trimmomatic | FASTQ files | - | 50 min | | 03.04
+| Reads preprocessing | Trimmomatic | FASTQ files | trimmed fasta files | 50 min | Done | 03.04
 | DNA assembly | Spades / Canu | - | - | 2 h / 4,5 h | | 11.04
 | Assembly evaluation | MUMmerplot | - | - | 5 min | | 11.04
 | Annotation | Prokka | - | - | 5 min | | 13.04
