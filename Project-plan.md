@@ -40,7 +40,7 @@ analysis.
 | Reads preprocessing | Trimmomatic | FASTQ files | trimmed fasta files | 50 min | Done | 03.04
 | DNA assembly | Spades / Canu | FastQ files | assembly fasta file | 2 h / 4,5 h | Done | 11.04
 | Assembly evaluation | MUMmerplot / Quast | FastQ files | assembly evaluation report | 5 min | Done | 11.04
-| Annotation | Prokka | - | - | 5 min | | 13.04
+| Annotation | Prokka | FastQ file | - | 5 min | Done | 13.04
 | Aligner | BWA | - | - | 30 min | | 14.04
 | Differential Expression | Htseq | - | - | 2 - 7 h | | 19.04
 
