@@ -46,7 +46,9 @@ The quality is slightly improved.
 - What do the LEADING, TRAILING and SLIDINGWINDOW options do?
 
 LEADING: Given a certain threshold of quality, cut the bases at the beginning of the read that are under that threshold.
+
 TRAILING: Given a certain threshold of quality, cut the bases at the end of the read that are under that threshold.
+
 SLIDINGWINDOW: Given a certain threshold of quality, use a sliding window and cut once the average quality within the window falls below the given threshold.
  
 # Genome Assembly
