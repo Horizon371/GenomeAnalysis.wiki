@@ -3,22 +3,28 @@
 ## Reads quality control
 
 
- Raw forward reads            |  Raw backward reads 
+ Raw forward reads quality |  Raw reverse reads quality
 :-------------------------:|:-------------------------:
 ![raw_1](https://github.com/Horizon371/GenomeAnalysis/assets/45963302/0d72a18a-b82a-4f84-9d03-e5dedd3a4494) | ![raw_2](https://github.com/Horizon371/GenomeAnalysis/assets/45963302/fe90682d-e64e-4f70-a0d1-800c0f988125)
+
+We can see that the Illumina short reads are of high quality. We can see a small decrease in the quality of the sequence towards the end, but that is to be expected with this kind of sequencing technology.
+
 
 
 **Extra Questions**
 
 - What is the structure of a FASTQ file?
 
-A FASTQ file contains 4 lines for each entry. The first line is a sequence identifier. The second row is the sequence. The third row is a "+" sign separator. The fourth row has the phred quality scores for each nucleotide in the sequence
+A FASTQ file contains 4 lines for each entry. The first line is a sequence identifier. The second row is the sequence. The third row is a "+" sign separator. The fourth row has the phred quality scores for each nucleotide in the sequence.
 
-- How is the quality of the data stored in the FASTQ files? How are paired reads
-identified?
+- How is the quality of the data stored in the FASTQ files? How are paired reads identified?
+
+The stored data is generally of high quality. 
+
 - How is the quality of your data?
-- What can generate the issues you observe in your data? Can these cause any
-problems during subsequent analyses?
+- What can generate the issues you observe in your data? Can these cause any problems during subsequent analyses?
+
+The 
 
 ## Reads preprocessing
 
@@ -26,9 +32,20 @@ The given reads were already trimmed, so there were not any adapters that were r
 
 **Extra Questions**
 - How many reads have been discarded after trimming?
+
+672 (0.04%) of the whole number of reads
+
 - How can this affect your future analyses and results?
+
+Probably it will improve the analysis since the discarded reads were of low quality. The number of discarded reads is too low in order to remove any signal from the data.
+
 - How is the quality of your data after trimming?
+
+The quality is slightly improved.
+
 - What do the LEADING, TRAILING and SLIDINGWINDOW options do?
+
+
 
 # Genome Assembly
 
