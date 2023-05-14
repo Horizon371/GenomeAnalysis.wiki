@@ -86,6 +86,9 @@ Scaffolds are composed of contigs that have gaps between them.
 A k-mer is a nucleotide sequence of k length. Generally, a length between half and 2/3 of the read length is an appropriate length for a k-mer. A small k-mer will result in many hits, which might increase the computational time. On the other hand, a k-mer that is too large might result in very few to no hits.
 
 - Some assemblers can include a read-correction step before doing the assembly. What is this step doing?
+
+Error correction tools usually attempt to correct the set of k-character substrings of reads called k-mers and then propagate corrections to whole reads which are important to have for many assemblers.
+
 - How different do different assemblers perform for the same data?
 - Can you see any other letter apart from AGTC in your assembly? If so, what are those?
 
