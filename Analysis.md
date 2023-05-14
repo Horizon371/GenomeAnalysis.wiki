@@ -87,10 +87,15 @@ A k-mer is a nucleotide sequence of k length. Generally, a length between half a
 
 - Some assemblers can include a read-correction step before doing the assembly. What is this step doing?
 
-Error correction tools usually attempt to correct the set of k-character substrings of reads called k-mers and then propagate corrections to whole reads which are important to have for many assemblers.
+Error correction step usually attempts to correct the k-mers and then propagate corrections to whole reads which are important to have for many assemblers. Often, the correction is done by discarding rare k-mers.
 
 - How different do different assemblers perform for the same data?
+
+In our case, Canu produced a superior assembly when compared to SPAdes. However, the data we used was different, so it is hard to compare based on our example. 
+
 - Can you see any other letter apart from AGTC in your assembly? If so, what are those?
+
+I cannot see any other letters in my assemblies.
 
 # Assembly evaluation
 
