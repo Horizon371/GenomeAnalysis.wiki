@@ -7,7 +7,7 @@
 :-------------------------:|:-------------------------:
 ![raw_1](https://github.com/Horizon371/GenomeAnalysis/assets/45963302/0d72a18a-b82a-4f84-9d03-e5dedd3a4494) | ![raw_2](https://github.com/Horizon371/GenomeAnalysis/assets/45963302/fe90682d-e64e-4f70-a0d1-800c0f988125)
 
-We can see that the Illumina short reads are generally of good quality and are exactly 90 base pairs long. We can see a small decrease in the quality of the sequence towards the end, especially in the reverse reads, but that is to be expected with this kind of sequencing technology. Given that the forward reads are of very good quality and the backward reads are of decent quality we can proceed with our analysis further.
+We can see that the Illumina short reads are generally of good quality and are exactly 90 base pairs long. We can see a small decrease in the quality of the sequence towards the end, especially in the reverse reads, but that is to be expected with this kind of sequencing technology. Given that the forward reads are of very good quality and the reverse reads are of decent quality we can proceed with our analysis further.
 
 
 
@@ -19,7 +19,7 @@ A FASTQ file contains 4 lines for each entry. The first line is a sequence ident
 
 - How is the quality of the data stored in the FASTQ files? How are paired reads identified?
 
-The stored data is generally of high quality. 
+The quality of the data is stored on the 4th line of each entry and is phred encoded. The paired reads should be identifiable through the sequence identifier present on the first line. At the end of this sequence identifier we have "x:N:0:28.", where "x" is usually 1 for the forward read and 2 for the reverse read.
 
 - How is the quality of your data?
 - What can generate the issues you observe in your data? Can these cause any problems during subsequent analyses?
