@@ -22,9 +22,12 @@ A FASTQ file contains 4 lines for each entry. The first line is a sequence ident
 The quality of the data is stored on the 4th line of each entry and is phred encoded. The paired reads should be identifiable through the sequence identifier present on the first line. At the end of this sequence identifier we have "x:N:0:28.", where "x" is usually 1 for the forward read and 2 for the reverse read.
 
 - How is the quality of your data?
+
+The quality of the data is good.
+
 - What can generate the issues you observe in your data? Can these cause any problems during subsequent analyses?
 
-The 
+The data looks mostly fine. The quality of the reads decreases visibly towards the end, especially in the case of the reverse reads, however, this is a common and well known phenomenon that surrounds Illumina reads. Even if the quality of the reads is not perfect towards the end, they are still regarded as good reads, so their negative impact on the analysis should be minimal.
 
 ## Reads preprocessing
 
