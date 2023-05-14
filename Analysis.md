@@ -1,15 +1,21 @@
-# Reads quality control
+# Read trimming and quality control
+
+## Reads quality control
 
 **Extra Questions**
 - What is the structure of a FASTQ file?
+
+A FASTQ file contains 4 lines for each entry. The first line is a sequence identifier. The second row is the sequence. The third row is a "+" sign separator. The fourth row has the phred quality scores for each nucleotide in the sequence
+
 - How is the quality of the data stored in the FASTQ files? How are paired reads
 identified?
 - How is the quality of your data?
 - What can generate the issues you observe in your data? Can these cause any
 problems during subsequent analyses?
 
+## Reads preprocessing
 
-# Reads preprocessing
+The given reads were already trimmed, so there were not any adapters that were removed by trimmomatic. 
 
 **Extra Questions**
 - How many reads have been discarded after trimming?
