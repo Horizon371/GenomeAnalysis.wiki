@@ -71,11 +71,20 @@ Canu outputs intermediate files for each one of its top level tasks: correction,
 
 - How many contigs do you expect? How many do you obtain?
 
-
+I would have expected 15 contigs, with one contig covering the whole chromosome. Canu outputs 9 contigs while SPAdes outputs 109 contigs. 
 
 - What is the difference between a ‘contig’ and a ‘unitig’?
+
+A contig is a sequence of overlaping fragments that form a contiguous sequence. A unitig is a high-confidence contig
+
 - What is the difference between a ‘contig’ and a ‘scaffold’?
+
+Scaffolds are composed of contigs that have gaps between them.
+
 - What are the k-mers? What k-mer(s) should you use? What are the problems and benefits of choosing a small kmer? And a big k-mer?
+
+A k-mer is a nucleotide sequence of k length. Generally, a length between half and 2/3 of the read length is an appropriate length for a k-mer. A small k-mer will result in many hits, which might increase the computational time. On the other hand, a k-mer that is too large might result in very few to no hits.
+
 - Some assemblers can include a read-correction step before doing the assembly. What is this step doing?
 - How different do different assemblers perform for the same data?
 - Can you see any other letter apart from AGTC in your assembly? If so, what are those?
