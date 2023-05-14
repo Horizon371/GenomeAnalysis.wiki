@@ -2,7 +2,14 @@
 
 ## Reads quality control
 
+
+ Raw forward reads            |  Raw backward reads 
+:-------------------------:|:-------------------------:
+![raw_1](https://github.com/Horizon371/GenomeAnalysis/assets/45963302/0d72a18a-b82a-4f84-9d03-e5dedd3a4494) | ![raw_2](https://github.com/Horizon371/GenomeAnalysis/assets/45963302/fe90682d-e64e-4f70-a0d1-800c0f988125)
+
+
 **Extra Questions**
+
 - What is the structure of a FASTQ file?
 
 A FASTQ file contains 4 lines for each entry. The first line is a sequence identifier. The second row is the sequence. The third row is a "+" sign separator. The fourth row has the phred quality scores for each nucleotide in the sequence
