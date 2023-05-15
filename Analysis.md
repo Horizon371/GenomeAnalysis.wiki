@@ -216,14 +216,33 @@ We can compare the results of two different structural annotation softwares by c
 
 In order to map our RNA-Seq reads to our assembly we used BWA.
 
-
 **Extra Questions**
 - What percentage of your reads map back to your contigs? Why do you think that is?
+
+* ERR1797969.bam: 98.25%
+* ERR1797970.bam: 98.35%
+* ERR1797971.bam: 98.30%
+* ERR1797972.bam: 98.59%
+* ERR1797973.bam: 98.25%
+* ERR1797974.bam: 98.25%
+
 - What potential issues can cause mRNA reads not to map properly to genes in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic projects?
+
+
+
 - What percentage of reads map to genes?
 - How many reads do not map to genes? What does that mean? How does that relate to the type of sequencing data you are mapping?
 - What do you interpret from your read coverage differences across the genome?
 - Do you see big differences between replicates?
+
+**Extra Questions Post-Mapping Analyses**
+- What is the structure of a SAM file, and how does it relate to a BAM file?
+- What is the structure of vcf and bcf files?
+- How many SNPs and INDELs do you get?
+- How is the quality of those variants?
+- What is the difference between the variant quality, the mapping quality and the
+fastq quality?
+- How are these variantes distributed along the genome?
 
 # Differential expression analysis
 
