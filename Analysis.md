@@ -143,13 +143,11 @@ Each quality metric can offer some information about the quality of the assembly
 - How does your assembly compare with the reference assembly? What can have
 caused the differences?
 
-
+My assembly has a longer length than the reference assembly. This could be the case since our sequenced organism contains additional plasmids and gene duplications.
 
 - Why do you think your assembly is better/worse than the public one?
-- When running metaQuast for a metagenome, it may happen that very few contigs
-map back to the reference genomes.
-- Is this expected?
-- Does that mean your assembly is bad? Why?
+
+I think that for the purpose of our analysis our assembly is better since it contains additional information about plasimds and mutations in the genome of our organism. This assembly will, most likely, yield better results when it comes to the differential gene expression analysis since the transcriptomics data has been collected from the same organism. 
 
 # Synteny comparison
 
