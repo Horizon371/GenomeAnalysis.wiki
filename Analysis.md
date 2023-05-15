@@ -226,11 +226,18 @@ In order to map our RNA-Seq reads to our assembly we used BWA.
    * ERR1797973.bam: 98.65%
    * ERR1797974.bam: 98.64%
 
+Quite a high percentage map to the assembled contigs. Probably there is some degree of contamination in our RNA-Seq data.
+
 - What potential issues can cause mRNA reads not to map properly to genes in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic projects?
 
+mRNA reads might not map properly due to contamination. Another reason might be reads that map into many genomic regions, such as rRNA reads. Usually this type of reads are dismissed by the aligner.
 
+Eukaryotic genomes are harder to map to due to alternative splicing, therefore the RNA-Seq reads might be harder to map to the eukaryotic genome when compared to prokaryotes.
 
 - What percentage of reads map to genes?
+
+Around 98% of the reads map to genes.
+
 - How many reads do not map to genes? What does that mean? How does that relate to the type of sequencing data you are mapping?
 - What do you interpret from your read coverage differences across the genome?
 - Do you see big differences between replicates?
@@ -240,8 +247,7 @@ In order to map our RNA-Seq reads to our assembly we used BWA.
 - What is the structure of vcf and bcf files?
 - How many SNPs and INDELs do you get?
 - How is the quality of those variants?
-- What is the difference between the variant quality, the mapping quality and the
-fastq quality?
+- What is the difference between the variant quality, the mapping quality and the fastq quality?
 - How are these variantes distributed along the genome?
 
 # Differential expression analysis
