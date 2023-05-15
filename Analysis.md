@@ -177,18 +177,45 @@ A larger number of threads will result in a faster execution of the algorithm si
 
 # Annotation
 
-For the annotation we used Prokka
+For the annotation we used Prokka. We can see a summary of its findings below:
+
+* contigs: 9
+* bases: 3135573
+* CDS: 3118
+* rRNA: 18
+* tRNA: 70
+* tmRNA: 1
+
 
 **Extra Questions**
 - What types of features are detected by the software? Which ones are more reliable a priori?
+
+CDS, rRNA, tRNA, tmRNA
+
 - How many features of each kind are detected in your contigs? Do you detect the same number of features as the authors? How do they differ?
+
+CDS: 3118, rRNA: 18, tRNA: 70, tmRNA: 1
+
 - Why is it more difficult to do the functional annotation in eukaryotic genomes?
+
+Eukaryotic genomes contain many more introns than prokaryotic genomes. Therefore, since eukaryotic genomes are less dense in exons, finding the coding regions is more challenging. Also, eukaryotes have alternative splicing, thus making the prediction of function even more complicated.
+
 - How many genes are annotated as ‘hypothetical protein’? Why is that so? How would you tackle that problem?
+
+1340 genes are labeled as ‘hypothetical protein’. Hypothetical proteins are coding regions in the genome that have an unknown function. One way to tackle the problem is to search these regions against other databases with the hope of finding a similar, functionally annotated, gene.
+
 - How can you evaluate the quality of the obtained functional annotation?
-- How comparable are the results obtained from two different structural annotation
-softwares?
+
+We can compare our annotation with the already reported annotations for the genome of our organism. Even if our sequenced organism has suffered mutations across several genes, our annotation should still be comparable to other annotations.
+
+- How comparable are the results obtained from two different structural annotation softwares?
+
+We can compare the results of two different structural annotation softwares by comparing their resulting annotations to other annotations taken from literature. If both tools use the same databases then we should be able to make a fair comparison with regards to the algorithms employed by each one of them.
 
 # RNA-Seq reads alignment against the assembled genome
+
+In order to map our RNA-Seq reads to our assembly we used BWA.
+
 
 **Extra Questions**
 - What percentage of your reads map back to your contigs? Why do you think that is?
