@@ -1,3 +1,4 @@
-* [Project plan](https://github.com/Horizon371/GenomeAnalysis/wiki/Project-plan)
-* [Analysis](https://github.com/Horizon371/GenomeAnalysis/wiki/Analysis)
-* [Software](https://github.com/Horizon371/GenomeAnalysis/wiki/Software)
+PAPER 1: RNA-seq and Tn-seq reveal fitness
+determinants of vancomycin-resistant
+Enterococcus faecium during growth in
+human serum
