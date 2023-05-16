@@ -12,7 +12,16 @@ We can see that the Illumina short reads are generally of good quality and are e
 
 ## Reads preprocessing
 
-The given reads were already trimmed, so there were not any adapters that were removed by trimmomatic. 
+ Trimmed forward reads quality | Trimmed reverse reads quality
+:-----------------------------:|:-------------------------:
+![image](https://github.com/Horizon371/GenomeAnalysis/assets/45963302/e783d9d8-39a9-42d4-918d-e81d2206a32c) | ![image](https://github.com/Horizon371/GenomeAnalysis/assets/45963302/01985deb-b7af-488a-bf67-3682f5d60d81)
+
+The given reads were already trimmed, so there were not any adapters that were removed by trimmomatic. However, we can see that the trimmed reads have improved their quality after being run through trimmomatic, especially in the case of the reverse reads. This is the case since trimmomatic also removed low quality bases from the reads. This comes at the cost of shorter reads overall. The trimmed reads have a length that varies between 36 and 90 base pairs.
+
+
+
+
+
 
 # Genome Assembly
 
