@@ -85,4 +85,4 @@ In order to map our RNA-Seq reads to our assembly we used BWA. We then converted
 
 ![image](https://github.com/Horizon371/GenomeAnalysis/assets/45963302/c205cb38-0959-4eb9-8f26-aa7978a84210)
 
-For the differential gene expression analysis we took
+For the differential gene expression analysis we filtered only the genes for which p-adjusted was smaller than 0.001 and the absolute value of log2FoldChange was higher than 1.5. Approximately 930 genes passed the set thresholds. We then selected the 20 most differentially expressed genes out of the filtered genes. Almost all genes except two are overexpressed in the human serum while being expressed in the brain heart infusion broth.
