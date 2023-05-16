@@ -83,8 +83,3 @@ In order to map our RNA-Seq reads to our assembly we used BWA. We then converted
 
 # Differential expression analysis
 
-## Read counting
-
-
-## Expression analyses
-
