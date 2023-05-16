@@ -19,10 +19,6 @@ We can see that the Illumina short reads are generally of good quality and are e
 The given reads were already trimmed, so there were not any adapters that were removed by trimmomatic. However, we can see that the trimmed reads have improved their quality after being run through trimmomatic, especially in the case of the reverse reads. This is the case since trimmomatic also removed low quality bases from the reads. This comes at the cost of shorter reads overall. The trimmed reads have a length that varies between 36 and 90 base pairs.
 
 
-
-
-
-
 # Genome Assembly
 
 For the DNA assembly we experimented with two assemblers: Canu and SPAdes. Canu was used for the PacBio reads while SPAdes created a hybrid assembly with Oxford Nanopore and Illumina reads. 
