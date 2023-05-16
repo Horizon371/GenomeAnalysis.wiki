@@ -62,7 +62,7 @@ We can see that we have one contig that maps to most of the reference genome. On
 Based on our homology analysis we can confidently say that our sequenced organism is part of the same species as the one of the reference genome.
 
 
-# Annotation
+# Annotation & RNA-Seq reads mapping
 
 For the annotation we used Prokka. We can see a summary of its findings below:
 
@@ -73,11 +73,7 @@ For the annotation we used Prokka. We can see a summary of its findings below:
 * tRNA: 70
 * tmRNA: 1
 
-
-# RNA-Seq reads alignment against the assembled genome
-
 In order to map our RNA-Seq reads to our assembly we used BWA. We then converted the SAM alignment files outputted by BWA into sorted BAM files. We have  6 BAM files, 3 for the samples grow in the special broth, and 3 for the samples grown in serum. 
-
 
 # Differential expression analysis
 
