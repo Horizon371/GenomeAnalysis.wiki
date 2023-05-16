@@ -85,10 +85,13 @@ In order to map our RNA-Seq reads to our assembly we used BWA. We then converted
 
 ![image](https://github.com/Horizon371/GenomeAnalysis/assets/45963302/c205cb38-0959-4eb9-8f26-aa7978a84210)
 
-For the differential gene expression analysis we filtered only the genes for which p-adjusted was smaller than 0.001 and the absolute value of log2FoldChange was higher than 1.5. Approximately 930 genes passed the set thresholds. We then selected the 20 most differentially expressed genes out of the filtered genes. Almost all genes except two are overexpressed in the human serum while being underexpressed in the brain heart infusion broth.
+For the differential gene expression analysis we filtered only the genes for which p-adjusted was smaller than 0.001 and the absolute value of log2FoldChange was higher than 1.5. Only 930 genes exhibited significantly different expression levels between the mediums. We then selected the 20 most differentially expressed genes out of the filtered genes. Almost all genes except two are overexpressed in the human serum while being underexpressed in the brain heart infusion broth. Given that there is a large number of significantly differentially expressed genes, we can state with a high degree of confidence that the growth in human serum is affected by multiple factors.
 
-Out of the 20 selected genes, only one of them is labeled as a hypothetical protein. The other 19 have been annotated by prokka.
+Out of the 20 selected genes, only one of them is labeled as a hypothetical protein. The other 19 have been annotated by prokka. All significantly differentially expressed genes were found on the chromosome. This contrasts the results from the paper where eight significantly expressed genes were also found on the plasmids.
 
+The study found that genes involved in carbohydrate uptake were some of the most significantly expressed genes. Our analysis did not find these genes. This could be the case since we had diverging aspects in our analysis, such as opting for a different assembly program. This difference might also be attributed to errors in the analysis or the data.
+
+However, both the paper and our analysis found that genes involved in biosynthesis of purine and pyrimidine nucleotides were found to exhibit higher expression levels in the case of bacteria grown in serum. 
 
 
 | ID           |         Database Identifier          |      Prokka Annotation    |
