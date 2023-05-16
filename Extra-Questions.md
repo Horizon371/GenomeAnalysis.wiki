@@ -223,7 +223,6 @@ BCF is the binary, compressed, version of a VCF file
 
 
 - What is the distribution of the counts per gene? Are most genes expressed? How many counts would indicate that a gene is expressed?
-- In the metagenomics project, the data doesn’t offer enough statistical power for a differential expression analysis. Why not? What can you still tell from the data only from the read counts?
 
 
 ## Expression Analyses
@@ -235,12 +234,3 @@ BCF is the binary, compressed, version of a VCF file
 - What is the q-value and how does it differ from the p-value? Which one should you use to determine if the result is statistically significant?
 - Do you need a normalization step? What would you normalize against? Does DESeq do it?
 - What would you do to increase the statistical power of your expression analysis?
-- In the metagenomics project, the data doesn’t offer enough statistical power for a differential expression analysis. Why not? What can you still tell from the data?1	CHROM	The name of the sequence (typically a chromosome) on which the variation is being called. This sequence is usually known as 'the reference sequence', i.e. the sequence against which the given sample varies.
-2	POS	The 1-based position of the variation on the given sequence.
-3	ID	The identifier of the variation, e.g. a [dbSNP](https://en.wikipedia.org/wiki/DbSNP) rs identifier, or if unknown a ".". Multiple identifiers should be separated by semi-colons without white-space.
-4	REF	The reference base (or bases in the case of an [indel](https://en.wikipedia.org/wiki/Indel)) at the given position on the given reference sequence.
-5	ALT	The list of alternative [alleles](https://en.wikipedia.org/wiki/Alleles) at this position.
-6	QUAL	A quality score associated with the inference of the given alleles.
-7	FILTER	A flag indicating which of a given set of filters the variation has failed or PASS if all the filters were passed successfully.
-8	INFO
-
