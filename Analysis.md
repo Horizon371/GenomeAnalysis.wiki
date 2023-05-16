@@ -86,3 +86,29 @@ In order to map our RNA-Seq reads to our assembly we used BWA. We then converted
 ![image](https://github.com/Horizon371/GenomeAnalysis/assets/45963302/c205cb38-0959-4eb9-8f26-aa7978a84210)
 
 For the differential gene expression analysis we filtered only the genes for which p-adjusted was smaller than 0.001 and the absolute value of log2FoldChange was higher than 1.5. Approximately 930 genes passed the set thresholds. We then selected the 20 most differentially expressed genes out of the filtered genes. Almost all genes except two are overexpressed in the human serum while being underexpressed in the brain heart infusion broth.
+
+
+| ID           |         Database Identifier          |      Prokka Annotation    |
+| --------     | -----------------------     | ----------------------
+EFEADKAH_00838 |          UniProtKB:P0AAI9             |         Malonyl CoA-acyl carrier protein transacylase  
+EFEADKAH_00837 |          UniProtKB:P99093             |         3-oxoacyl-[acyl-carrier-protein] reductase FabG  
+EFEADKAH_00314 |          UniProtKB:P0AG84             |         putative oxidoreductase YghA  
+EFEADKAH_00583|          UniProtKB:P99162             |         Phosphoribosylglycinamide formyltransferase 
+EFEADKAH_02309|          UniProtKB:P24138             |         Oligopeptide transport system permease protein OppB  
+EFEADKAH_02311|          UniProtKB:P24136|         Oligopeptide transport ATP-binding protein OppD  
+EFEADKAH_02312|          UniProtKB:P24137|         Oligopeptide transport ATP-binding protein OppF  
+EFEADKAH_02313|          ISfinder:ISEfa4             |         IS200/IS605 family transposase ISEfa4
+EFEADKAH_01570|          UniProtKB:A2RI45           |         Biotin transporter BioY2
+EFEADKAH_00585|          UniProtKB:P99164             |         Amidophosphoribosyltransferase  
+EFEADKAH_00584|          UniProtKB:Q97TA2|         Phosphoribosylformylglycinamidine cyclo-ligase
+EFEADKAH_00528|          - |         hypothetical protein  
+EFEADKAH_00589|          UniProtKB:P12046|         Phosphoribosylaminoimidazole-succinocarboxamide synthase
+EFEADKAH_00587|          UniProtKB:P12041|         Phosphoribosylformylglycinamidine synthase subunit PurQ
+EFEADKAH_00586|          UniProtKB:P12042|         Phosphoribosylformylglycinamidine synthase subunit PurL
+EFEADKAH_00581|          UniProtKB:P12039|         Phosphoribosylamine--glycine ligase  
+EFEADKAH_00838 |          P0AAI9             |         Malonyl CoA-acyl carrier protein transacylase  
+EFEADKAH_00838 |          P0AAI9             |         Malonyl CoA-acyl carrier protein transacylase  
+EFEADKAH_00838 |          P0AAI9             |         Malonyl CoA-acyl carrier protein transacylase  
+EFEADKAH_00838 |          P0AAI9             |         Malonyl CoA-acyl carrier protein transacylase  
+EFEADKAH_00838 |          P0AAI9             |         Malonyl CoA-acyl carrier protein transacylase  
+EFEADKAH_00838 |          P0AAI9             |         Malonyl CoA-acyl carrier protein transacylase  
