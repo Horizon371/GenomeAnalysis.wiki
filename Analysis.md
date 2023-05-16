@@ -262,10 +262,6 @@ Main fields in a VCF are:
     FILTER: displays PASS if the variation has passed all filters. Displays the failed filters otherwise
     INFO: List of key-value pairs containing information about the variation
 
-<!--EndFragment-->
-</body>
-</html>
-
 
 - How many SNPs and INDELs do you get?
 - How is the quality of those variants?
