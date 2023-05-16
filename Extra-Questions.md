@@ -187,19 +187,18 @@ SAM files are a file format used to store sequence alignments. SAM files are mad
 Each alignment line has 11 mandatory fields:
 
 ```
- QNAME: template NAME
- FLAG: bitwise FLAG
- RNAME: References sequence NAME
- POS: leftmost mapping POSition
- MAPQ: MAPping Quality
+ QNAME: template name
+ FLAG: bitwise flag
+ RNAME: reference sequence name
+ POS: leftmost mapping position
+ MAPQ: mapping quality
  CIGAR: CIGAR string
- RNEXT: Reference name of the mate/next read
- PNEXT: Position of the mate/next read
+ RNEXT: reference name of the mate/next read
+ PNEXT: position of the mate/next read
  TLEN: template length
  SEQ: segment sequence
  QUAL: phred quality
 ```
-
 
 A BAM file is just a binary, compressed, SAM file.
 
@@ -217,6 +216,8 @@ Main fields in a VCF are:
     QUAL: a quality score for our variant
     FILTER: displays PASS if the variation has passed all filters. Displays the failed filters otherwise
     INFO: List of key-value pairs containing information about the variation
+
+BCF is the binary, compressed, version of a VCF file
 
 ## Read counting
 
