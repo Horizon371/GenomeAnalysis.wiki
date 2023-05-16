@@ -85,7 +85,6 @@ I cannot see any other letters in my assemblies.
 
 ## Assembly evaluation
 
-**Extra Questions**
 - What do measures like N50, N90, etc. mean? How can they help you evaluate the
 quality of your assembly? Which measure is the best to summarize the quality of
 the assembly (N50, number of ORFs, completeness, total size, longest contig ...)
