@@ -106,9 +106,7 @@ EFEADKAH_00589|          UniProtKB:P12046|         Phosphoribosylaminoimidazole-
 EFEADKAH_00587|          UniProtKB:P12041|         Phosphoribosylformylglycinamidine synthase subunit PurQ
 EFEADKAH_00586|          UniProtKB:P12042|         Phosphoribosylformylglycinamidine synthase subunit PurL
 EFEADKAH_00581|          UniProtKB:P12039|         Phosphoribosylamine--glycine ligase  
-EFEADKAH_00838 |          P0AAI9             |         Malonyl CoA-acyl carrier protein transacylase  
-EFEADKAH_00838 |          P0AAI9             |         Malonyl CoA-acyl carrier protein transacylase  
-EFEADKAH_00838 |          P0AAI9             |         Malonyl CoA-acyl carrier protein transacylase  
-EFEADKAH_00838 |          P0AAI9             |         Malonyl CoA-acyl carrier protein transacylase  
-EFEADKAH_00838 |          P0AAI9             |         Malonyl CoA-acyl carrier protein transacylase  
-EFEADKAH_00838 |          P0AAI9             |         Malonyl CoA-acyl carrier protein transacylase  
+EFEADKAH_00582|          UniProtKB:P67544|         Bifunctional purine biosynthesis protein PurH
+EFEADKAH_01645|          UniProtKB:P0A9Q7|         Aldehyde-alcohol dehydrogenase
+EFEADKAH_02307|          UniProtKB:P26906|         Dipeptide-binding protein DppE
+EFEADKAH_00580|          UniProtKB:P76187|         Oxidoreductase YdhF
