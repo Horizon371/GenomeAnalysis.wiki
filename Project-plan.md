@@ -42,7 +42,7 @@ analysis.
 | Assembly evaluation | MUMmerplot / Quast | FastQ files | assembly evaluation report | 5 min | Done | 11.04
 | Annotation | Prokka | FastQ file | Annotation GFF file | 5 min | Done | 13.04
 | Aligner | BWA | FastQ files | BAM files | 30 min | Done | 14.04
-| Differential Expression | Htseq | - | - | 2 - 7 h | | 19.04
+| Differential Expression | Htseq / DESeq | BAM / Gene count files | - | 2 - 7 h | Done | 19.04
 
 ## Data management
 
