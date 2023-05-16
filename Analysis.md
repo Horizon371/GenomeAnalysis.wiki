@@ -252,14 +252,15 @@ SAM files are a file format used to store sequence alignments. A BAM file is jus
 VCF (Varian Call Format) is a type of format used to store variations in gene sequences. Since storing all information about a certain genome would be redundant, a VCF only stores the gene variants that differ from the reference genome. This greatly reduces the size of the file. 
 
 Main fields in a VCF are: 
-  - CHROM: The name of the chromosome
-  - POS: the position on the chromosome at which we can find the variant
-  - ID: the identifier of the variant
-  - REF: the bases that can be found at the current position in the reference
-  - ALT: the alternative alleles at this position
-  - QUAL: a quality score for our variant
-  - FILTER: displays PASS if the variation has passed all filters. Displays the failed filters otherwise
-  - INFO: List of key-value pairs containing information about the variation
+
+    CHROM: The name of the chromosome
+    POS: the position on the chromosome at which we can find the variant
+    ID: the identifier of the variant
+    REF: the bases that can be found at the current position in the reference
+    ALT: the alternative alleles at this position
+    QUAL: a quality score for our variant
+    FILTER: displays PASS if the variation has passed all filters. Displays the failed filters otherwise
+    INFO: List of key-value pairs containing information about the variation
 
 <!--EndFragment-->
 </body>
