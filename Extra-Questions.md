@@ -224,9 +224,10 @@ BCF is the binary, compressed, version of a VCF file
 
 - What is the distribution of the counts per gene? Are most genes expressed? How many counts would indicate that a gene is expressed?
 
-There are 1068 genes that do not contain any RNA-Seq reads mapped to them. 
+Based on our graph, we can see that there are 0 genes for which we have expression at value 1 on x axis. Given that x axis is displayed in a log2 scale, this would translate to a count value of 2 ( 1 = log2(2) ). Therefore we could consider that the log2 count values lower than 1=log2(2) come from noise. Thus, we can conclude that a number of counts higher than 2 will show significant evidence for gene expression.
 
-Based on our graph, we can see that there are 0 counts at value 1, which is log2(2). Therefore we could consider 
+There are 1068 genes that do not contain any RNA-Seq reads mapped to them. There are 298 + 210 genes that contain two or less reads mapped to them. This gives a total of 1576 genes that are not expressed, which is still a small fraction of the total number of genes.
+
 
 ![image](https://github.com/Horizon371/GenomeAnalysis/assets/45963302/c5a319b5-5f6c-4937-a059-16de968f685b)
 
