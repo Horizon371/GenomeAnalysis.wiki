@@ -236,8 +236,24 @@ There are 1068 genes that do not contain any RNA-Seq reads mapped to them. There
 
 **Extra Questions**
 - If your expression results differ from those in the published article, why could it be?
+
+ This could be the case since we had diverging aspects in our analysis, such as opting for a different assembly program. This difference might also be attributed to errors in the analysis or the data.
+
 - How do the different samples and replicates cluster together?
+
+The samples from the BHI and Serum exhibit similar expression patterns across the most significant differentially expressed genes.
+
 - What effect and implications has the p-value selection in the expression results?
+
+The p-value is a measurement that lets us asses how statistically significant is the expression level of a given gene. A commonly agreed threshold for the p-value is 0.05, but the lower it can get, the better. Lowering the p-value will yield fewer results, but those results will be more statistically significant ( less likely to occur by chance ). 
+
 - What is the q-value and how does it differ from the p-value? Which one should you use to determine if the result is statistically significant?
+
+The q-value is the p-value that has been adjusted for the false discovery rate. Using the q-value is preferable over the p-value.
+
 - Do you need a normalization step? What would you normalize against? Does DESeq do it?
+
+
 - What would you do to increase the statistical power of your expression analysis?
+
+I would try to collect more samples or to maximize the quality of my samples.
