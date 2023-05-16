@@ -87,6 +87,9 @@ In order to map our RNA-Seq reads to our assembly we used BWA. We then converted
 
 For the differential gene expression analysis we filtered only the genes for which p-adjusted was smaller than 0.001 and the absolute value of log2FoldChange was higher than 1.5. Approximately 930 genes passed the set thresholds. We then selected the 20 most differentially expressed genes out of the filtered genes. Almost all genes except two are overexpressed in the human serum while being underexpressed in the brain heart infusion broth.
 
+Out of the 20 selected genes, only one of them is labeled as a hypothetical protein. The other 19 have been annotated by prokka.
+
+
 
 | ID           |         Database Identifier          |      Prokka Annotation    |
 | --------     | -----------------------     | ----------------------
