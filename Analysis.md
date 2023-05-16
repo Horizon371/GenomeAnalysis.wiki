@@ -84,3 +84,5 @@ In order to map our RNA-Seq reads to our assembly we used BWA. We then converted
 # Differential expression analysis
 
 ![image](https://github.com/Horizon371/GenomeAnalysis/assets/45963302/c205cb38-0959-4eb9-8f26-aa7978a84210)
+
+For the differential gene expression analysis we took
