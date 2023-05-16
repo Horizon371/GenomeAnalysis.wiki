@@ -183,11 +183,13 @@ Around 98% of the reads map to genes.
 
 - What is the structure of a SAM file, and how does it relate to a BAM file?
 
-SAM files are a file format used to store sequence alignments. A BAM file is just a compressed SAM file.
+SAM files are a file format used to store sequence alignments. SAM files are made up of a header and an alignment section. Header lines start with ‘@’, while alignment lines do not. Each alignment line has 11 mandatory fields for essential alignment
+
+A BAM file is just a binary, compressed, SAM file.
 
 - What is the structure of vcf and bcf files?
 
-VCF (Varian Call Format) is a type of format used to store variations in gene sequences. Since storing all information about a certain genome would be redundant, a VCF only stores the gene variants that differ from the reference genome. This greatly reduces the size of the file. 
+VCF (Variant Call Format) is a type of format used to store variations in gene sequences. Since storing all information about a certain genome would be redundant, a VCF only stores the gene variants that differ from the reference genome. This greatly reduces the size of the file. 
 
 Main fields in a VCF are: 
 
@@ -199,13 +201,6 @@ Main fields in a VCF are:
     QUAL: a quality score for our variant
     FILTER: displays PASS if the variation has passed all filters. Displays the failed filters otherwise
     INFO: List of key-value pairs containing information about the variation
-
-
-- How many SNPs and INDELs do you get?
-- How is the quality of those variants?
-- What is the difference between the variant quality, the mapping quality and the fastq quality?
-- How are these variantes distributed along the genome?
-
 
 ## Read counting
 
