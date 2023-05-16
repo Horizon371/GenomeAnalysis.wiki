@@ -224,6 +224,8 @@ BCF is the binary, compressed, version of a VCF file
 
 - What is the distribution of the counts per gene? Are most genes expressed? How many counts would indicate that a gene is expressed?
 
+![image](https://github.com/Horizon371/GenomeAnalysis/assets/45963302/c5a319b5-5f6c-4937-a059-16de968f685b)
+
 
 ## Expression Analyses
 
