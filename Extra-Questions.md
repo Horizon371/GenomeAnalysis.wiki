@@ -41,7 +41,7 @@ TRAILING: Given a certain threshold of quality, cut the bases at the end of the 
 SLIDINGWINDOW: Given a certain threshold of quality, use a sliding window and cut once the average quality within the window falls below the given threshold.
 
 
-# Genome Assembly
+## Genome Assembly
 
 - What information can you get from the plots and reports given by the assembler (if you get any)?
 
