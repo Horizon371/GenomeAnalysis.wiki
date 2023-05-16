@@ -244,7 +244,28 @@ Around 98% of the reads map to genes.
 
 **Extra Questions Post-Mapping Analyses**
 - What is the structure of a SAM file, and how does it relate to a BAM file?
+
+SAM files are a file format used to store sequence alignments. A BAM file is just a compressed SAM file.
+
 - What is the structure of vcf and bcf files?
+
+VCF (Varian Call Format) is a type of format used to store variations in gene sequences. Since storing all information about a certain genome would be redundant, a VCF only stores the gene variants that differ from the reference genome. This greatly reduces the size of the file. 
+
+Main fields in a VCF are: 
+  - CHROM: The name of the chromosome
+  - POS: the position on the chromosome at which we can find the variant
+  - ID: the identifier of the variant
+  - REF: the bases that can be found at the current position in the reference
+  - ALT: the alternative alleles at this position
+  - QUAL: a quality score for our variant
+  - FILTER: displays PASS if the variation has passed all filters. Displays the failed filters otherwise
+  - INFO: List of key-value pairs containing information about the variation
+
+<!--EndFragment-->
+</body>
+</html>
+
+
 - How many SNPs and INDELs do you get?
 - How is the quality of those variants?
 - What is the difference between the variant quality, the mapping quality and the fastq quality?
@@ -267,4 +288,11 @@ Around 98% of the reads map to genes.
 - What is the q-value and how does it differ from the p-value? Which one should you use to determine if the result is statistically significant?
 - Do you need a normalization step? What would you normalize against? Does DESeq do it?
 - What would you do to increase the statistical power of your expression analysis?
-- In the metagenomics project, the data doesn’t offer enough statistical power for a differential expression analysis. Why not? What can you still tell from the data?
+- In the metagenomics project, the data doesn’t offer enough statistical power for a differential expression analysis. Why not? What can you still tell from the data?1	CHROM	The name of the sequence (typically a chromosome) on which the variation is being called. This sequence is usually known as 'the reference sequence', i.e. the sequence against which the given sample varies.
+2	POS	The 1-based position of the variation on the given sequence.
+3	ID	The identifier of the variation, e.g. a [dbSNP](https://en.wikipedia.org/wiki/DbSNP) rs identifier, or if unknown a ".". Multiple identifiers should be separated by semi-colons without white-space.
+4	REF	The reference base (or bases in the case of an [indel](https://en.wikipedia.org/wiki/Indel)) at the given position on the given reference sequence.
+5	ALT	The list of alternative [alleles](https://en.wikipedia.org/wiki/Alleles) at this position.
+6	QUAL	A quality score associated with the inference of the given alleles.
+7	FILTER	A flag indicating which of a given set of filters the variation has failed or PASS if all the filters were passed successfully.
+8	INFO
