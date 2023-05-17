@@ -84,7 +84,7 @@ For the differential gene expression analysis we filtered only the genes for whi
 Out of the 20 selected genes, only one of them is labeled as a hypothetical protein. The other 19 have been annotated by prokka. All significantly differentially expressed genes were found on the chromosome. This contrasts the results from the paper where eight significantly expressed genes were also found on the plasmids.
 
 
-Three genes that are involved in the oligopeptide transport system are also significantly overexpressed in the case of serum
+Three genes that are involved in the oligopeptide transport system are also significantly overexpressed in the case of serum (
 
 
 
