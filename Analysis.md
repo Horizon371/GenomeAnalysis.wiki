@@ -73,7 +73,7 @@ For the annotation we used Prokka. We can see a summary of its findings below:
 * tRNA: 70
 * tmRNA: 1
 
-In order to map our RNA-Seq reads to our assembly we used BWA. We then converted the SAM alignment files outputted by BWA into sorted BAM files. We have  6 BAM files, 3 for the samples grow in the special broth, and 3 for the samples grown in serum. 
+In order to map our RNA-Seq reads to our assembly we used BWA. We then converted the SAM alignment files outputted by BWA into sorted BAM files. We have  6 BAM files, 3 for the samples grow in the rich medium, and 3 for the samples grown in serum. 
 
 # Differential expression analysis
 
