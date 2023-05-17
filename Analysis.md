@@ -91,9 +91,6 @@ The study found that genes involved in carbohydrate uptake were some of the most
 
 However, both the paper and our analysis found that genes involved in biosynthesis of purine and pyrimidine nucleotides were found to exhibit significantly higher expression levels in the case of bacteria grown in serum. 
 
-The results of our analysis show that 
-
-
 | ID           |         Database Identifier          |      Prokka Annotation    | GO |
 | --------     | -----------------------     | ----------------------| ---------------| 
 EFEADKAH_00838 |          UniProtKB:P0AAI9             |         Malonyl CoA-acyl carrier protein transacylase FabD | cytosol, fatty acid byosinthesis
