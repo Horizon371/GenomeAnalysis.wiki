@@ -201,6 +201,7 @@ The reads that do not map to genes probably contain ribosomal RNA or some type o
 
 - What do you interpret from your read coverage differences across the genome?
 
+The differences in gene coverage come from different expression patterns based on the medium (BH or Serum). The read coverage plots from Artemis show a similar coverage of the samples taken from the same medium. 
 
 
 - Do you see big differences between replicates?
