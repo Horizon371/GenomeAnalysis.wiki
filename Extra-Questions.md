@@ -155,12 +155,14 @@ We can compare the results of two different structural annotation softwares by c
 
 - What percentage of your reads map back to your contigs? Why do you think that is?
 
-   * ERR1797969.bam: 98.25%
-   * ERR1797970.bam: 98.35%
-   * ERR1797971.bam: 98.30%
-   * ERR1797972.bam: 98.59%
-   * ERR1797973.bam: 98.65%
-   * ERR1797974.bam: 98.64%
+  ```
+   ERR1797969.bam: 98.25%
+   ERR1797970.bam: 98.35%
+   ERR1797971.bam: 98.30%
+   ERR1797972.bam: 98.59%
+   ERR1797973.bam: 98.65%
+   ERR1797974.bam: 98.64%
+  ```
 
 Most reads map back to the contigs. 
 
@@ -172,16 +174,27 @@ mRNA reads might not map properly due to contamination. Another reason might be 
 
 - What percentage of reads map to genes?
 
-Around 98% of the reads map to genes.
+  ```
+   ERR1797969.bam: 82.2%
+   ERR1797970.bam: 82.9%
+   ERR1797971.bam: 82.0%
+   ERR1797972.bam: 94.9%
+   ERR1797973.bam: 95.0%
+   ERR1797974.bam: 94.8%
+  ```
+
+We can substract the number of reads that are not mapped to any genes (given by ht seq) from the total number of reads mapped (given by samtools flagstat). Then we can compute the percentage of reads mapped to genes.
 
 - How many reads do not map to genes? What does that mean? How does that relate to the type of sequencing data you are mapping?
 
-   * ERR1797969.bam: 4201211
-   * ERR1797970.bam: 4529624
-   * ERR1797971.bam: 4562637
-   * ERR1797972.bam: 994092
-   * ERR1797973.bam: 975650
-   * ERR1797974.bam: 939526
+  ```
+   ERR1797969.bam: 4201211
+   ERR1797970.bam: 4529624
+   ERR1797971.bam: 4562637
+   ERR1797972.bam: 994092
+   ERR1797973.bam: 975650
+   ERR1797974.bam: 939526
+  ```
 
 The reads that do not map to genes probably contain ribosomal RNA or some type of regulatory RNA.
 
