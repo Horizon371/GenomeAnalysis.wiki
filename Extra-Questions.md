@@ -183,7 +183,7 @@ mRNA reads might not map properly due to contamination. Another reason might be 
    ERR1797974.bam: 94.8%
   ```
 
-We can substract the number of reads that are not mapped to any genes (given by ht seq) from the total number of reads mapped (given by samtools flagstat). Then we can compute the percentage of reads that have been mapped to genes out of all reads.
+We can substract the number of reads that are not mapped to any genes (given by ht seq) from the total number of reads mapped (given by samtools flagstat). Then we can compute the percentage of reads that have been mapped to genes out of all the reads.
 
 - How many reads do not map to genes? What does that mean? How does that relate to the type of sequencing data you are mapping?
 
