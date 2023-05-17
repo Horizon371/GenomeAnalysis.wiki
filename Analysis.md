@@ -61,6 +61,12 @@ We can see that we have one contig that maps to most of the reference genome. On
 
 Based on our homology analysis we can confidently say that our first contig covers the chromosome of the bacterium almost in its entirety. The extra contigs are very likely to be plasmids.
 
+# Plasmid identification
+
+In order to identify the plasmids from our assembly, we used PlasmidFinder. The tool lets us tweak a couple of parameters before performing the analysis, namely the minimum percentage of coverage between a plasmid and the uploaded data, and the minimum identity between the matching gene and the corresponding sequence in the assembly. We set the minimum coverage to 60% and the minimum identity to 80%.
+
+Plasmid finder returned 6 hits of 100% identity. One hit occured in the second contig, two in the 5th, one the 7th contig and, finally, 2 in the 9th contig.
+
 
 # Annotation & RNA-Seq reads mapping
 
