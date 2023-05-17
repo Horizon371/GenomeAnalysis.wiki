@@ -162,7 +162,9 @@ We can compare the results of two different structural annotation softwares by c
    * ERR1797973.bam: 98.65%
    * ERR1797974.bam: 98.64%
 
-Quite a high percentage map to the assembled contigs. Probably there is some degree of contamination in our RNA-Seq data.
+Most reads map back to the contigs. 
+
+In the case of the small percentage of reads that do not map, we might have had some contamination in our reads or there was an error somewhere in the analysis. 
 
 - What potential issues can cause mRNA reads not to map properly to genes in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic projects?
 
@@ -185,7 +187,12 @@ The reads that do not map to genes probably contain ribosomal RNA or some type o
 
 
 - What do you interpret from your read coverage differences across the genome?
+
+
+
 - Do you see big differences between replicates?
+
+No, the expression patterns of the replicates are really similar. 
 
 ## Post-Mapping
 
