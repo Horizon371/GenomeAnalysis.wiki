@@ -103,27 +103,6 @@ My assembly has a longer length than the reference assembly. This could be the c
 
 I think that for the purpose of our analysis our assembly is better since it contains additional information about plasimds and mutations in the genome of our organism. This assembly will, most likely, yield better results when it comes to the differential gene expression analysis since the transcriptomics data has been collected from the same organism. 
 
-
-## Homology search
-
-- How relevant is the output format that you choose?
-
-The output can help us easily visualize the synteny of the genes from our assembly with the help of Artemis. 
-
-- How do the resulting hits vary when you change the minimum e-value?
-
-The e-value is a value that tells us the statistical significance of each individual blast hit. It describes the number of hits one can expect to see by chance. Decreasing the e-value will reduce the number of hits we have at our disposal, but the remaining hits will be more significant.
-
-- How is the alignment score calculated?
-
-The alignment score is calculated by adding substitution and gap scores in the alignment.
-
-- How important is the number of threads when you blast against a database, or
-against a particular sequence?
-
-A larger number of threads will result in a faster execution of the algorithm since we can run it concurrently. Multithreading might especially come in handy if we run blast on a cluster.
-
-
 ## Annotation
 
 - What types of features are detected by the software? Which ones are more reliable a priori?
@@ -149,6 +128,26 @@ We can compare our annotation with the already reported annotations for the geno
 - How comparable are the results obtained from two different structural annotation softwares?
 
 We can compare the results of two different structural annotation softwares by comparing their resulting annotations to other annotations taken from literature. If both tools use the same databases then we should be able to make a fair comparison with regards to the algorithms employed by each one of them.
+
+
+## Homology search
+
+- How relevant is the output format that you choose?
+
+The output can help us easily visualize the synteny of the genes from our assembly with the help of Artemis. 
+
+- How do the resulting hits vary when you change the minimum e-value?
+
+The e-value is a value that tells us the statistical significance of each individual blast hit. It describes the number of hits one can expect to see by chance. Decreasing the e-value will reduce the number of hits we have at our disposal, but the remaining hits will be more significant.
+
+- How is the alignment score calculated?
+
+The alignment score is calculated by adding substitution and gap scores in the alignment.
+
+- How important is the number of threads when you blast against a database, or
+against a particular sequence?
+
+A larger number of threads will result in a faster execution of the algorithm since we can run it concurrently. Multithreading might especially come in handy if we run blast on a cluster.
 
 
 ## Mapping
