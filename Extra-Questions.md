@@ -192,7 +192,7 @@ The reads that do not map to genes probably contain ribosomal RNA or some type o
 
 - Do you see big differences between replicates?
 
-No, the expression patterns of the replicates are really similar. 
+No, the expression statistics of the replicates are really similar. 
 
 ## Post-Mapping
 
