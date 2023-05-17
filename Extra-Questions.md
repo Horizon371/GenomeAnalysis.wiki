@@ -282,7 +282,7 @@ The q-value is the p-value that has been adjusted for the false discovery rate. 
 
 - Do you need a normalization step? What would you normalize against? Does DESeq do it?
 
-The aim of normalization is to make expression levels comparable. DeSeq peforms normalization against the mean as part of transformations such as variance stabilizing transformations ( vst ) or regularized logarithm ( rlog ).
+The aim of normalization is to make expression levels comparable. DeSeq performs normalization internally by calculating the geometric mean across the given samples.
 
 - What would you do to increase the statistical power of your expression analysis?
 
