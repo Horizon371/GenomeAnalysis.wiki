@@ -89,7 +89,9 @@ On the other hand, there is a plethora of genes that are significantly overexpre
 
 The study found that genes involved in carbohydrate uptake were some of the most significantly expressed genes. Our analysis did not find these genes. This could be the case since we had diverging aspects in our analysis, such as opting for a different assembly program. This difference might also be attributed to errors in the analysis or the data.
 
-However, both the paper and our analysis found that genes involved in biosynthesis of purine and pyrimidine nucleotides were found to exhibit higher expression levels in the case of bacteria grown in serum, 
+However, both the paper and our analysis found that genes involved in biosynthesis of purine and pyrimidine nucleotides were found to exhibit significantly higher expression levels in the case of bacteria grown in serum. 
+
+The results of our analysis show that 
 
 
 | ID           |         Database Identifier          |      Prokka Annotation    | GO |
@@ -99,8 +101,8 @@ EFEADKAH_00837 |          UniProtKB:P99093             |         3-oxoacyl-[acyl
 EFEADKAH_00314 |          UniProtKB:P0AG84             |         putative oxidoreductase YghA  | NADP or NAD acceptor
 EFEADKAH_00583|          UniProtKB:P99162             |         Phosphoribosylglycinamide formyltransferase purN | binding site
 EFEADKAH_02309|          UniProtKB:P24138             |         Oligopeptide transport system permease protein OppB  | plasma membrane, transmembrane transport
-EFEADKAH_02311|          UniProtKB:P24136|         Oligopeptide transport ATP-binding protein OppD   | plasma membrane, ATP binding
-EFEADKAH_02312|          UniProtKB:P24137|         Oligopeptide transport ATP-binding protein OppF  | plasma membrane, ATP binding
+EFEADKAH_02311|          UniProtKB:P24136|         Oligopeptide transport ATP-binding protein OppD   | plasma membrane, peptide transport
+EFEADKAH_02312|          UniProtKB:P24137|         Oligopeptide transport ATP-binding protein OppF  | plasma membrane, peptide transport
 EFEADKAH_02313|          ISfinder:ISEfa4             |         IS200/IS605 family transposase ISEfa4 | transposase
 EFEADKAH_01570|          UniProtKB:A2RI45           |         Biotin transporter BioY2 | Biotin transporter
 EFEADKAH_00585|          UniProtKB:P99164             |         Amidophosphoribosyltransferase PurF  | biosynthesis of purine and pyrimidine
