@@ -83,9 +83,14 @@ For the differential gene expression analysis we filtered only the genes for whi
 
 Out of the 20 selected genes, only one of them is labeled as a hypothetical protein. The other 19 have been annotated by prokka. All significantly differentially expressed genes were found on the chromosome. This contrasts the results from the paper where eight significantly expressed genes were also found on the plasmids.
 
+
+Three genes that are involved in the oligopeptide transport system are also significantly overexpressed in the case of serum
+
+
+
 The study found that genes involved in carbohydrate uptake were some of the most significantly expressed genes. Our analysis did not find these genes. This could be the case since we had diverging aspects in our analysis, such as opting for a different assembly program. This difference might also be attributed to errors in the analysis or the data.
 
-However, both the paper and our analysis found that genes involved in biosynthesis of purine and pyrimidine nucleotides were found to exhibit higher expression levels in the case of bacteria grown in serum. 
+However, both the paper and our analysis found that genes involved in biosynthesis of purine and pyrimidine nucleotides were found to exhibit higher expression levels in the case of bacteria grown in serum, namely OppB, OppD and OppF. 
 
 
 | ID           |         Database Identifier          |      Prokka Annotation    |
