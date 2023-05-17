@@ -166,15 +166,24 @@ Quite a high percentage map to the assembled contigs. Probably there is some deg
 
 - What potential issues can cause mRNA reads not to map properly to genes in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic projects?
 
-mRNA reads might not map properly due to contamination. Another reason might be reads that map into many genomic regions, such as rRNA reads. Usually this type of reads are dismissed by the aligner.
-
-Eukaryotic genomes are harder to map to due to alternative splicing, therefore the RNA-Seq reads might be harder to map to the eukaryotic genome when compared to prokaryotes.
+mRNA reads might not map properly due to contamination. Another reason might be reads that map into many genomic regions, such as rRNA reads. Usually this type of reads are dismissed by the aligner. When it comes to mapping to the eukaryotic genome, the complexity is increased even further due to alternative splicing.
 
 - What percentage of reads map to genes?
 
 Around 98% of the reads map to genes.
 
 - How many reads do not map to genes? What does that mean? How does that relate to the type of sequencing data you are mapping?
+
+   * ERR1797969.bam: 4201211
+   * ERR1797970.bam: 4529624
+   * ERR1797971.bam: 4562637
+   * ERR1797972.bam: 994092
+   * ERR1797973.bam: 975650
+   * ERR1797974.bam: 939526
+
+The reads that do not map to genes probably contain ribosomal RNA or some type of regulatory RNA.
+
+
 - What do you interpret from your read coverage differences across the genome?
 - Do you see big differences between replicates?
 
