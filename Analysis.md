@@ -29,7 +29,7 @@ Both assemblies have a similar coverage of the genome, with Canu being slightly 
 
 The CG content of the assemblies is similar between the two methods. Moreover, the GC contents are similar to the reference genome. Both assemblies also have similar duplication rates. 
 
-Another interesting thing to note is that both assemblies have a larger length than the refernce genome. This might mean that our organism`s genome contains additional plasmids or gene duplications. 
+Another interesting thing to note is that both assemblies have a larger length than the reference genome. This might mean that our sequenced genome contains additional plasmids or gene duplications. 
 
 In conclusion, we will further proceed our analysis with the Canu assembly resulted from the PacBio reads since it is the better quality assembly.
 
