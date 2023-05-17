@@ -76,7 +76,7 @@ Plasmid finder returned 6 hits in total.
    rep29|          100|        738 / 738 | tig00000009 | 4567..5304 | [Aus0085](http://www.ncbi.nlm.nih.gov/nuccore/Aus0085)
    rep29|          100|        738 / 738 | tig00000009 | 13886..14623 | [Aus0085](http://www.ncbi.nlm.nih.gov/nuccore/Aus0085)
 
-Given the fact that the contigs 2,5,7 and 9 have regions that map to other plasmids once again supports the fact that these contigs are also plasmids. 
+Given the fact that the contigs 2,5,7 and 9 have regions that map to other plasmids once again supports the fact that these contigs are, in fact, plasmids. 
 
 
 
