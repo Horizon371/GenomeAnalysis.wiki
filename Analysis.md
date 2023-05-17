@@ -113,3 +113,9 @@ EFEADKAH_00582|          UniProtKB:P67544|         Bifunctional purine biosynthe
 EFEADKAH_01645|          UniProtKB:P0A9Q7|         Aldehyde-alcohol dehydrogenase AdhE | membrane, iron binding, carbon utilization, response to oxidative stress
 EFEADKAH_02307|          UniProtKB:P26906|         Dipeptide-binding protein DppE | protein transport
 EFEADKAH_00580|          UniProtKB:P76187|         Oxidoreductase YdhF | cytosol, oxioreductase activity
+
+
+# Conclusion
+
+The goal of our analysis was to identify genes that allow E. faecium to grow in human blood. Our results seem to hint at the fact that the biosynthesis of purine and pyrimidine, as well as the transport of oligopeptides and biotin are key contributing factors to the proliferation and survival of E. faecium in human blood. Drugs that target these biological processes could have a strong antibacterial effect against the studies organism.
+
