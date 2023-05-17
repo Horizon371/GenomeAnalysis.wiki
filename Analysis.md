@@ -84,34 +84,35 @@ For the differential gene expression analysis we filtered only the genes for whi
 Out of the 20 selected genes, only one of them is labeled as a hypothetical protein. The other 19 have been annotated by prokka. All significantly differentially expressed genes were found on the chromosome. This contrasts the results from the paper where eight significantly expressed genes were also found on the plasmids.
 
 
-Three genes that are involved in the oligopeptide transport system are also significantly overexpressed in the case of serum (
+Three genes that are involved in the oligopeptide transport system are also significantly overexpressed in the case of serum, namely OppB, OppD and OppF. 
 
+There is also a significant amount of genes that are involved in ATP binding and membrane transport (fabD, bioY2. 
 
 
 The study found that genes involved in carbohydrate uptake were some of the most significantly expressed genes. Our analysis did not find these genes. This could be the case since we had diverging aspects in our analysis, such as opting for a different assembly program. This difference might also be attributed to errors in the analysis or the data.
 
-However, both the paper and our analysis found that genes involved in biosynthesis of purine and pyrimidine nucleotides were found to exhibit higher expression levels in the case of bacteria grown in serum, namely OppB, OppD and OppF. 
+However, both the paper and our analysis found that genes involved in biosynthesis of purine and pyrimidine nucleotides were found to exhibit higher expression levels in the case of bacteria grown in serum, 
 
 
 | ID           |         Database Identifier          |      Prokka Annotation    |
 | --------     | -----------------------     | ----------------------
-EFEADKAH_00838 |          UniProtKB:P0AAI9             |         Malonyl CoA-acyl carrier protein transacylase  
+EFEADKAH_00838 |          UniProtKB:P0AAI9             |         Malonyl CoA-acyl carrier protein transacylase FabD
 EFEADKAH_00837 |          UniProtKB:P99093             |         3-oxoacyl-[acyl-carrier-protein] reductase FabG  
 EFEADKAH_00314 |          UniProtKB:P0AG84             |         putative oxidoreductase YghA  
-EFEADKAH_00583|          UniProtKB:P99162             |         Phosphoribosylglycinamide formyltransferase 
+EFEADKAH_00583|          UniProtKB:P99162             |         Phosphoribosylglycinamide formyltransferase purN 
 EFEADKAH_02309|          UniProtKB:P24138             |         Oligopeptide transport system permease protein OppB  
 EFEADKAH_02311|          UniProtKB:P24136|         Oligopeptide transport ATP-binding protein OppD  
 EFEADKAH_02312|          UniProtKB:P24137|         Oligopeptide transport ATP-binding protein OppF  
 EFEADKAH_02313|          ISfinder:ISEfa4             |         IS200/IS605 family transposase ISEfa4
 EFEADKAH_01570|          UniProtKB:A2RI45           |         Biotin transporter BioY2
-EFEADKAH_00585|          UniProtKB:P99164             |         Amidophosphoribosyltransferase  
-EFEADKAH_00584|          UniProtKB:Q97TA2|         Phosphoribosylformylglycinamidine cyclo-ligase
+EFEADKAH_00585|          UniProtKB:P99164             |         Amidophosphoribosyltransferase PurF  
+EFEADKAH_00584|          UniProtKB:Q97TA2|         Phosphoribosylformylglycinamidine cyclo-ligase PurM
 EFEADKAH_00528|          - |         hypothetical protein  
-EFEADKAH_00589|          UniProtKB:P12046|         Phosphoribosylaminoimidazole-succinocarboxamide synthase
+EFEADKAH_00589|          UniProtKB:P12046|         Phosphoribosylaminoimidazole-succinocarboxamide synthase PurC
 EFEADKAH_00587|          UniProtKB:P12041|         Phosphoribosylformylglycinamidine synthase subunit PurQ
 EFEADKAH_00586|          UniProtKB:P12042|         Phosphoribosylformylglycinamidine synthase subunit PurL
-EFEADKAH_00581|          UniProtKB:P12039|         Phosphoribosylamine--glycine ligase  
+EFEADKAH_00581|          UniProtKB:P12039|         Phosphoribosylamine--glycine ligase  PurD
 EFEADKAH_00582|          UniProtKB:P67544|         Bifunctional purine biosynthesis protein PurH
-EFEADKAH_01645|          UniProtKB:P0A9Q7|         Aldehyde-alcohol dehydrogenase
+EFEADKAH_01645|          UniProtKB:P0A9Q7|         Aldehyde-alcohol dehydrogenase AdhE
 EFEADKAH_02307|          UniProtKB:P26906|         Dipeptide-binding protein DppE
 EFEADKAH_00580|          UniProtKB:P76187|         Oxidoreductase YdhF
