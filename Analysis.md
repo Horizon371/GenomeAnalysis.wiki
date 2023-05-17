@@ -83,14 +83,9 @@ For the differential gene expression analysis we filtered only the genes for whi
 
 Out of the 20 selected genes, only one of them is labeled as a hypothetical protein. The other 19 have been annotated by prokka. All significantly differentially expressed genes were found on the chromosome. This contrasts the results from the paper where eight significantly expressed genes were also found on the plasmids.
 
+When it comes to the expression patterns of the bacteria grown in serum, the only significantly underexpressed genes were involved in fatty acid biosynthesis and elongation.
 
-Three genes that are involved in the oligopeptide transport system are also significantly overexpressed in the case of serum, namely OppB, OppD and OppF. 
-
-There is also a significant amount of genes that are involved in ATP binding and membrane transport (fabD, bioY2. 
-
-Binding sites: AdhE, 
-
-: BioY2
+On the other hand, there is a plethora of genes that are significantly overexpressed when compared to the broth grown bacteria. Among these we can note genes that are involved in the oligopeptide transport system, biosynthesis of purine and pyrimidine, protein transport, biotin transport, iron binding and oxidative stress. We can also see significant overexpression among genes involved in the creation of the plasma membrane, cytosol and binding sites. 
 
 
 The study found that genes involved in carbohydrate uptake were some of the most significantly expressed genes. Our analysis did not find these genes. This could be the case since we had diverging aspects in our analysis, such as opting for a different assembly program. This difference might also be attributed to errors in the analysis or the data.
