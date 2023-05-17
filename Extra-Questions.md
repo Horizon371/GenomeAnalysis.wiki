@@ -249,11 +249,12 @@ The p-value is a measurement that lets us asses how statistically significant is
 
 - What is the q-value and how does it differ from the p-value? Which one should you use to determine if the result is statistically significant?
 
-The q-value is the p-value that has been adjusted for the false discovery rate. Using the q-value is preferable over the p-value.
+The q-value is the p-value that has been adjusted for the false discovery rate. P-value gives us the probability of a false positive for only a single test. If we are running multiple tests on small samples we should use the q-value.
 
 - Do you need a normalization step? What would you normalize against? Does DESeq do it?
 
+The aim of normalization is to reduce noise while preserving actual biological variation in the data. We can make data transformations that normalize against against the mean. Transformations such as variance stabilizing transformations ( vst ) or regularized logarithm ( rlog ) perform this kind of normalization.
 
 - What would you do to increase the statistical power of your expression analysis?
 
-I would try to collect more samples or to maximize the quality of my samples.
+One way would be to collect more samples. Another way would be to maximize the quality of both the raw samples, but also the quality of the intermediate outputs in the analysis.
