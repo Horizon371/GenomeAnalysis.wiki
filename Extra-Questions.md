@@ -10,7 +10,7 @@ The quality of the data is stored on the 4th line of each entry and is phred enc
 
 - How is the quality of your data?
 
-The quality of the data is good.
+Based on the FastQC report, the quality of the data is generally good and passes all quality checks.
 
 - What can generate the issues you observe in your data? Can these cause any problems during subsequent analyses?
 
@@ -26,11 +26,11 @@ The data looks mostly fine. The quality of the reads decreases visibly towards t
 
 - How can this affect your future analyses and results?
 
-Probably it will improve the analysis since the discarded reads were of low quality. The number of discarded reads is too low in order to remove any signal from the data.
+Probably it will improve the analysis since the discarded reads were of low quality. The number of discarded reads is low enough so it does not remove a considerable amount of signal from the data.
 
 - How is the quality of your data after trimming?
 
-The quality is slightly improved.
+The quality has improved especially in the case of the reverse reads. However, the read lengths vary a lot after trimming.
 
 - What do the LEADING, TRAILING and SLIDINGWINDOW options do?
 
