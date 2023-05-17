@@ -76,7 +76,7 @@ Plasmid finder returned 6 hits in total.
    rep29|          100|        738 / 738 | tig00000009 | 4567..5304 | [Aus0085](http://www.ncbi.nlm.nih.gov/nuccore/Aus0085)
    rep29|          100|        738 / 738 | tig00000009 | 13886..14623 | [Aus0085](http://www.ncbi.nlm.nih.gov/nuccore/Aus0085)
 
-The results returned by the analysis show that the contigs 2,5,7 and 9 have regions that map with a high identity to other known plasmids.
+The results returned by the analysis show that the contigs 2,5,7 and 9 contain regions that map with high identity to other known plasmid sequences. We did not get any hits for contigs 3,4,6 and 8. When looking at the genbank accession number, we can see that many of the matched plasmids have been previously in the genome of Enterococcus faecium.
 
 
 
