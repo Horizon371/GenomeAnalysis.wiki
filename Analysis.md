@@ -59,7 +59,7 @@ Total aligned length     |    2582278     |            2492561
 
 We can see that we have one contig that maps to most of the reference genome. One difference between our assembly and the reference consists of two large inversions. There are 8 contiguous sequences in our assembly that do not map to the reference, and there is a small part of the reference that does not map to our assembly. This is not an issue since our first contig maps almost entirely to the reference genome. 
 
-Based on our homology analysis we can confidently say that our sequenced organism is part of the same species as the one of the reference genome.
+Based on our homology analysis we can confidently say that our first contig covers the chromosome of the bacterium almost in its entirety. The extra contigs are very likely to be plasmids.
 
 
 # Annotation & RNA-Seq reads mapping
