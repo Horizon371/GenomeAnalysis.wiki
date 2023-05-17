@@ -117,5 +117,5 @@ EFEADKAH_00580|          UniProtKB:P76187|         Oxidoreductase YdhF | cytosol
 
 # Conclusion
 
-The goal of our analysis was to identify genes that allow E. faecium to grow in human blood. Fatty acid synthesis seems to have a detrimental effect on the survival of the bacteria in human serum. Our results also hint at the fact that the biosynthesis of purine and pyrimidine, as well as the transport of oligopeptides and biotin are key contributing factors to the proliferation and survival of E. faecium in human blood. Drugs that target these biological processes could have a strong antibacterial effect against the bacteria. 
+The goal of our analysis was to identify genes that allow E. faecium to grow in human blood. Fatty acid synthesis seems to have a detrimental effect on the survival of the bacteria in human serum. Our results also hint at the fact that the biosynthesis of purine and pyrimidine, as well as the transport of oligopeptides and biotin are key contributing factors to the proliferation and survival of E. faecium in human blood. Drugs that target these biological processes could have a strong antibacterial effect against E. faecium. 
 
