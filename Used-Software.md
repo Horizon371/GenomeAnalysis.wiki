@@ -24,6 +24,10 @@
 
 [Quast](https://github.com/ablab/quast) is an assembly quality assessment tool. It evaluates assemblies by employing various metrics. It can evaluate both genome and metagenome assemblies. The scope of our project only requires genome assembly evaluation.
 
+# Plasmid Identification
+
+[PlasmidFinder-2.0](https://cge.food.dtu.dk/services/PlasmidFinder/) is a tool developed by Center for Genomic Epidemiology, DTU.
+
 # Annotation
 
 ## Prokka
