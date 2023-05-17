@@ -97,7 +97,7 @@ Each quality metric can offer some information about the quality of the assembly
 - How does your assembly compare with the reference assembly? What can have
 caused the differences?
 
-My assembly has a longer length than the reference assembly. This could be the case since our sequenced organism contains additional plasmids and gene duplications.
+My assembly has a longer length than the reference assembly. This could be the case since our sequenced genome contains additional plasmids and gene duplications.
 
 - Why do you think your assembly is better/worse than the public one?
 
