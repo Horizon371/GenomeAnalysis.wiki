@@ -65,16 +65,19 @@ Based on our homology analysis we can confidently say that our first contig cove
 
 In order to identify the plasmids from our assembly, we used PlasmidFinder. The tool lets us tweak a couple of parameters before performing the analysis, namely the minimum percentage of coverage between a plasmid and the uploaded data, and the minimum identity between the matching plasmid sequence and the corresponding sequence in the assembly. We set the minimum coverage to 60% and the minimum identity to 80%.
 
-Plasmid finder returned 5 hits of 100% identity and one hit 99.62% identity. One hit occured in the second contig, two in the 5th, one the 7th contig and, finally, 2 in the 9th contig.
+Plasmid finder returned 6 hits in total.
 
 | Plasmid     |         Identity          |     Query / Template length    | Contig |     Position in contig |Accession number
 | --------     | -----------------------     | ----------------------|    ---------------| ---------------| ---------------| 
    repUS15|          99.62|        1041 / 1041 | tig00000002 | 3648..4687 | [CP004064](http://www.ncbi.nlm.nih.gov/nuccore/CP004064)
    rep1|          100|        1491 / 1491 | tig00000005 | 10522..12012 | [AF007787](http://www.ncbi.nlm.nih.gov/nuccore/AF007787)
    rep2|          100|        1494 / 1494 | tig00000005 | 32599..34092 | [X92945](http://www.ncbi.nlm.nih.gov/nuccore/X92945)
-   rep17|          100             |        1041 / 1041 | tig00000007 | 10465..11505 | [AF507977](http://www.ncbi.nlm.nih.gov/nuccore/AF507977)
+   rep17|          100   |     1041 / 1041 | tig00000007 | 10465..11505 | [AF507977](http://www.ncbi.nlm.nih.gov/nuccore/AF507977)
    rep29|          100|        738 / 738 | tig00000009 | 4567..5304 | [Aus0085](http://www.ncbi.nlm.nih.gov/nuccore/Aus0085)
    rep29|          100|        738 / 738 | tig00000009 | 13886..14623 | [Aus0085](http://www.ncbi.nlm.nih.gov/nuccore/Aus0085)
+
+Given the fact that the contigs 2,5,7 and 9 have regions that map to other plasmids once again supports the fact that these contigs are also plasmids. 
+
 
 
 # Annotation & RNA-Seq reads mapping
