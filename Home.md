@@ -1,8 +1,4 @@
-PAPER: RNA-seq and Tn-seq reveal fitness
-determinants of vancomycin-resistant
-Enterococcus faecium during growth in
-human serum
-
+Paper: [RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant Enterococcus faecium during growth in human serum](https://pubmed.ncbi.nlm.nih.gov/29162049/)
 # Project plan
 
 ## Overview
